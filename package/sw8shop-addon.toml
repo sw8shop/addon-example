@@ -1,0 +1,15 @@
+# The oldest version of sw8shop's contract with addons that this one needs. 6 gives a panel the colors of the window.
+manifest_version = 6
+id = "example"
+name = "Example"
+version = "0.1.0"
+description = "Shows the name of the computer that the project is on"
+# What `sw8shop addon ls` tells the agents of a project with this addon.
+guide = "Run `sw8shop addon run example computer` to learn the name of the computer that you work on."
+
+# What the panel and the agents can run. `hostname` is a program of macOS and of Windows. A program of your own is a
+# file in this folder, such as "bin/example", and on Windows bin/example.exe.
+[[actions]]
+id = "computer"
+title = "Show the name of the computer"
+command = ["hostname"]
